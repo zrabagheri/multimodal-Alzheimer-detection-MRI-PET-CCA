@@ -4,6 +4,8 @@ A small demonstration notebook for combining structural MRI and metabolic PET im
 
 > Bagheri, Z., Hosseinzadeh, H. (2026). Early Alzheimer's detection using multimodal imaging with canonical correlation analysis. *International Journal of Intelligent Systems: Theory and Applications in Medical Science and Industries*, 1(2). [doi:10.83303/istam.2026.1256165](https://doi.org/10.83303/istam.2026.1256165)
 
+The notebook was written in 2025 and uploaded to GitHub in 2026.
+
 **Please note:** this notebook is a simplified version written for teaching and illustration. It does not reproduce the analysis or the results reported in the paper. In particular, it uses a single 80/20 train/test split (the paper uses repeated 5-fold cross-validation) and PLS canonical correlation from scikit-learn as the fusion step. Please refer to the paper for the reported results.
 
 ## What the notebook does
